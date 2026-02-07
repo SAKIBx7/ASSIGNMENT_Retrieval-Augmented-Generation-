@@ -22,3 +22,4 @@ This project focuses on:
 5. Retrieve top-k relevant chunks
 6. Generate answers strictly from retrieved context
 
+"# ASSIGNMENT_Retrieval-Augmented-Generation-" 
